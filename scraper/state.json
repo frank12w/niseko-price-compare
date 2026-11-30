@@ -1,50 +1,50 @@
 {
   "chase4snow": {
     "url": "https://chaseforsnow.com/lessons-niseko-en/",
-    "hash": "ee21fc1574210532d3d82a31e0da3fff884ba4cd4907fc59f6be8bcc8fb080bc",
-    "last_checked_at": "2026-11-23T01:15:25.828083+00:00",
-    "last_changed_at": "2026-10-18T22:40:39.680408+00:00"
+    "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+    "last_checked_at": "2026-11-30T02:19:49.333957+00:00",
+    "last_changed_at": "2026-11-30T02:19:49.333957+00:00"
   },
   "snowman": {
     "url": "https://snowman-club.com/pricing/",
-    "hash": "dfdc463d997de25ad5b5d1fd6187f618c999a619624d70322380775fc059d4a8",
-    "last_checked_at": "2026-11-23T01:15:27.484985+00:00",
-    "last_changed_at": "2026-11-09T00:21:27.159387+00:00"
+    "hash": "8df0be6b650e81f0bb438a27802fde4b31d956e1a883eee8cfaec8e6b550c56b",
+    "last_checked_at": "2026-11-30T02:19:50.521494+00:00",
+    "last_changed_at": "2026-11-30T02:19:50.521494+00:00"
   },
   "snowandflow": {
     "url": "https://www.snowandflow.com/lesson-en",
     "hash": "4010be89cf2971bc877bb24f8b72da3a49a9bb02493823023c6869eb37ba913f",
-    "last_checked_at": "2026-11-23T01:15:28.363535+00:00",
+    "last_checked_at": "2026-11-30T02:19:51.736799+00:00",
     "last_changed_at": "2026-10-12T00:07:19.072374+00:00"
   },
   "pinnacle": {
     "url": "https://pinnacle-snow.com/private-ski-snowboard-lessons/",
     "hash": "af159307ccf0994aef188623443d15843904793f37255fbcf9b75f6450bc005e",
-    "last_checked_at": "2026-11-23T01:15:28.660503+00:00",
+    "last_checked_at": "2026-11-30T02:19:52.042937+00:00",
     "last_changed_at": "2026-10-25T22:56:33.895306+00:00"
   },
   "fuyu": {
     "url": "https://www.fuyuski.co/en/courses",
     "hash": "3bfd2ec02e38966b970a929103a0fb53ae6470251ad66ede1ee818ded37feee6",
-    "last_checked_at": "2026-11-23T01:15:29.810995+00:00",
+    "last_checked_at": "2026-11-30T02:19:52.732994+00:00",
     "last_changed_at": "2026-11-02T00:03:35.624182+00:00"
   },
   "baddies": {
     "url": "https://www.thebaddiesxx.com/lesson-price",
     "hash": "33456046645f5aeee1e75c2484dac1ecf1b8327dbb8184c599a0418ba748cf2b",
-    "last_checked_at": "2026-11-23T01:15:30.192819+00:00",
+    "last_checked_at": "2026-11-30T02:19:53.079348+00:00",
     "last_changed_at": "2026-11-02T00:03:35.891405+00:00"
   },
   "niss": {
     "url": "https://hanazononiseko.com/en/winter/ski-school/private",
-    "hash": "9dc347d6d855fd7b805bd8ead86e5c58e7f67575b7425c7ecf4b6483e00508e4",
-    "last_checked_at": "2026-11-23T01:15:32.612617+00:00",
-    "last_changed_at": "2026-11-09T00:21:30.386364+00:00"
+    "hash": "f8428d856ff565ec1c16c57f54125e376d4e0495c2b31d322d9250cc0467b718",
+    "last_checked_at": "2026-11-30T02:19:55.299255+00:00",
+    "last_changed_at": "2026-11-30T02:19:55.299255+00:00"
   },
   "gosnow": {
     "url": "https://www.gosnowniseko.com/lessons/private-lessons",
-    "hash": "5230ca5ef315adc7f52edec2731b5ede5ec2ee982ce4df41afed3aeb7ecee3d7",
-    "last_checked_at": "2026-11-23T01:15:30.739118+00:00",
-    "last_changed_at": "2026-11-23T01:15:30.739118+00:00"
+    "hash": "76d74ac255a474821280923e635eb044308340b62d4490c2beef24f4e7d39203",
+    "last_checked_at": "2026-11-30T02:19:53.826459+00:00",
+    "last_changed_at": "2026-11-30T02:19:53.826459+00:00"
   }
 }
